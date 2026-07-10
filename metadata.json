@@ -1,0 +1,6 @@
+{
+  "name": "Portal Desa Jadimulya",
+  "description": "Portal Informasi Resmi, Pelayanan Publik Mandiri, Visualisasi Data Kependudukan, dan Panel Administrasi Desa Jadimulya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
